@@ -379,5 +379,16 @@
                 sparkle:edSignature="TbFU37N1cH9XAVsJip5PxlrA8Rau48Ncdfoyd3ysbbJoDvii5QpYgttm7VxhM7K8aGdQ8lLzThpZkctY+pkFAg=="
             />
         </item>
+            <item>
+            <title>SirVoice 1.1.4</title>
+            <sparkle:version>104</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <enclosure
+                url="https://github.com/lwang2-godaddy/sirvoice-releases/releases/download/v1.1.4/SirVoice-1.1.4.dmg"
+                length="23423121"
+                type="application/octet-stream"
+                sparkle:edSignature="cWBccybDeeDRDMM2a7QO2pXzpfTgsbgUy/lBbgzBLqiz8H5N26QKCPd8vECitHS6CwG/QoLzsKIrIr5cxEH/BQ=="
+            />
+        </item>
     </channel>
 </rss>
