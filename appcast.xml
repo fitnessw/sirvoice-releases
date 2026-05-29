@@ -390,5 +390,16 @@
                 sparkle:edSignature="cWBccybDeeDRDMM2a7QO2pXzpfTgsbgUy/lBbgzBLqiz8H5N26QKCPd8vECitHS6CwG/QoLzsKIrIr5cxEH/BQ=="
             />
         </item>
+            <item>
+            <title>SirVoice 1.1.5</title>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <enclosure
+                url="https://github.com/lwang2-godaddy/sirvoice-releases/releases/download/v1.1.5/SirVoice-1.1.5.dmg"
+                length="23499981"
+                type="application/octet-stream"
+                sparkle:edSignature="mev/cpp2AL1F41GxeDb8d3CHSPfISjBp8RtPsjUURIiyUjcU9Ah+maGHs+0euk9jSXx7evvZNzp0zxK3C7qlCA=="
+            />
+        </item>
     </channel>
 </rss>
